@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chapter Five – Spiritual Distress</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Open+Sans&display=swap" rel="stylesheet">
+  <style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1a1a2e;
+  font-family: 'Open Sans', sans-serif;
+  color: #f5f5dc;
+  padding: 2rem;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: #ffd700;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: #f0e68c;
+  margin-bottom: 0.5rem;
+  letter-spacing: 1px;
+}
+
+.section {
+  margin-bottom: 3rem;
+}
+
+.section p {
+  font-size: 1.8rem;
+  line-height: 1.8;
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+
+.chapter-img {
+  width: 600px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(255,255,255,0.2);
+  margin-top: 1rem;
+}
+
+.tbc {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffd700;
+  margin-top: 2rem;
+}
+
+.navigation {
+  margin-top: 2rem;
+}
+
+.navigation a {
+  margin: 0.5rem;
+  text-decoration: none;
+  color: #f5f5dc;
+  font-weight: bold;
+  border: 2px solid #f5f5dc;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  transition: background 0.3s ease;
+}
+
+.navigation a:hover {
+  background: #f5f5dc;
+  color: #1a1a2e;
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>CHAPTER FIVE</h2>
+    <h1>SPIRITUAL DISTRESS</h1>
+
+    <div class="section">
+      <p><strong>2018:</strong><br><br>
+        Oshonaka is graduating today (30/12/2018) and she's at the last get-together party of her school.  
+        She's enjoying her time with her friends. Once school was the only friend of her but now almost the whole school is her friend and her school was also very famous.  
+        At that party she was seeing the last moment with her school friends and suddenly she lost her consciousness.  
+        Everyone got worried and quickly took her to the hospital.
+      </p>
+      <img src="https://pics.imcdb.org/10555/hiace2.14.jpg" alt="Ambulance scene" class="chapter-img" />
+    </div>
+
+    <div class="section">
+      <p>
+        After two days, Oshonaka found herself in the hospital and asked the nurse what happened.  
+        The nurse wasn’t sure, so she called the doctor. The doctor came and explained everything.  
+        Oshonaka had a mysterious disease — half of her heart wasn’t functioning.  
+        Physically, her heart looked fine, but it wasn’t working to support her body.<br><br>
+        The disease spread across the country and became breaking news.  
+        People started judging Oshonaka, and she became mentally unstable.  
+        She stopped going out and isolated herself. The doctor also said she had a strange mind.
+      </p>
+      <img src="https://fushino.wordpress.com/wp-content/uploads/2015/03/shigatsu1.jpg" alt="Hospital room" class="chapter-img" />
+    </div>
+
+    <div class="section">
+      <p>
+        According to the doctor, Oshonaka had very little time left.  
+        After that day, she started counting her last days on Earth and patiently waited for the end.
+      </p>
+      <img src="https://wallpaperaccess.com/full/875785.jpg" alt="Oshonaka alone at twilight" class="chapter-img" />
+    </div>
+
+    <div class="tbc" id="end">TO BE CONTINUED</div>
+
+  
+
+    
+  </div>
+<!-- Audio player (hidden) -->
+<audio id="bg-music" src="https://cdn.pixabay.com/download/audio/2022/10/30/audio_5c6e1b3e6d.mp3?filename=calm-and-sad-piano-sensitive-asmr-piano-334176.mp3"></audio>
+
+<script>
+  const music = document.getElementById("bg-music");
+  const endTrigger = document.getElementById("end");
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        music.play();
+      }
+    });
+  }, { threshold: 1.0 });
+
+  observer.observe(endTrigger);
+</script>
+  </script>
+</body>
+</html>
